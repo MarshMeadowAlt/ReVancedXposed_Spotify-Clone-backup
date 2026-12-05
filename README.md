@@ -2,10 +2,6 @@
 
 ---
 
-> **Backup/clone of [MarshMeadow/ReVancedXposed_Spotify-Clone](https://github.com/MarshMeadow/ReVancedXposed_Spotify-Clone)** — mirrored copy for archival; development happens on the original repo.
-
----
-
 <div align="center">
   <h1>ReVanced Xposed Spotify</h1>
   <br>
